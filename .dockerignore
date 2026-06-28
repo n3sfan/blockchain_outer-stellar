@@ -1,0 +1,9 @@
+.git
+.pytest_cache
+**/__pycache__
+**/*.pyc
+target
+move/sui_bridge/build
+move/sui_bridge/Move.lock
+move/sui_bridge/Published.toml
+move/sui_bridge/Pub.*.toml

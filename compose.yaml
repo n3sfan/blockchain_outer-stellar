@@ -1,0 +1,16 @@
+services:
+  outerstellar:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8545:8545"
+    environment:
+      - HTTP_PORT=8545
+      - TIMEOUT=0
+      - OUTERSTELLAR_STELLAR_PROTOCOL_VERSION=26
+      - SHARED_SECRET=REDACTED
+
+networks:
+  default:
+    name: outerstellar-net
